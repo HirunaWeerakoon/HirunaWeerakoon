@@ -72,8 +72,8 @@ Building automated CI/CD pipelines, containerized infrastructure, and reliable c
 
 <h3>GitHub Analytics</h3>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HirunaWeerakoon&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=0891b2&icon_color=0891b2&text_color=c9d1d9&ring_color=0891b2" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HirunaWeerakoon&layout=compact&hide_border=true&bg_color=0d1117&title_color=0891b2&text_color=c9d1d9" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HirunaWeerakoon&theme=github_dark" alt="GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HirunaWeerakoon&theme=github_dark" alt="Top Languages" />
 
 <br />
 
